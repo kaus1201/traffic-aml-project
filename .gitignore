@@ -4,3 +4,4 @@ __pycache__/
 outputs/models/*
 data/*.csv
 .DS_Store
+!outputs/models/m3_metrics.json
